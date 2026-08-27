@@ -3,6 +3,6 @@
 Ich studiere **Wirtschaftsinformatik** an der Universität Bamberg. 
 
 ## Mein Techstack 🛠️
-* **Sprachen:** Python, Java, C, SQL, R
-* **Frameworks:** Flask, REST, HTML/JS
+* **Sprachen:** Python, Java, JS, C, SQL, R
+* **Frameworks:** Flask, REST, HTML/JS, React
 * **Tools:** Docker, Git, PostgreSQL
